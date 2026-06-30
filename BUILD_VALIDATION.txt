@@ -1,0 +1,8 @@
+TalentSignal_RankAI build validation
+
+- repository structure: single project root, no extra project/submission wrapper folders
+- frontend bundled production shortlist: present
+- frontend bundled submission.csv: present
+- root submission.csv: present
+- final architecture: FastAPI backend + static frontend
+- Streamlit: not used

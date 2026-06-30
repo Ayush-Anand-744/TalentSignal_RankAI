@@ -1,0 +1,9 @@
+project_name: TalentSignal_RankAI
+owner: Ayush Anand
+submission_type: AI candidate ranking system
+ranked_output: submission.csv
+approach_deck_pdf: TalentSignal_RankAI_Approach_Deck.pdf
+approach_deck_pptx: TalentSignal_RankAI_Approach_Deck.pptx
+validation_status: Submission is valid.
+architecture: Hybrid evidence-based candidate ranking with FastAPI backend and static professional frontend.
+live_project_note: Deploy this repository as-is. Submit root submission.csv and docs/TalentSignal_RankAI_Approach_Deck.pdf as the required challenge deliverables.

@@ -1,0 +1,15 @@
+services:
+  - type: web
+    name: talentsignal-rankai-backend
+    runtime: docker
+    rootDir: .
+    dockerfilePath: Dockerfile
+    envVars:
+      - key: CORS_ORIGINS
+        value: https://talentsignal-rankai.onrender.com
+  - type: web
+    name: talentsignal-rankai
+    runtime: static
+    rootDir: frontend
+    buildCommand: ""
+    staticPublishPath: .

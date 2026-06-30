@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TalentSignal_RankAI</title>
+  <meta name="description" content="TalentSignal_RankAI is a production candidate discovery and ranking system that understands role fit beyond keyword matching." />
+  <link rel="stylesheet" href="assets/styles.css?v=20260630-fix2" />
+</head>
+<body>
+  <div class="ambient"></div>
+  <header class="topbar">
+    <a class="brand" href="#top" aria-label="TalentSignal_RankAI home">
+      <span class="brand-mark">TS</span>
+      <span>TalentSignal_<b>RankAI</b></span>
+    </a>
+    <nav>
+      <a href="#shortlist">Shortlist</a>
+      <a href="#method">Method</a>
+      <a href="#api">API</a>
+      <a class="pill" id="downloadCsv" href="data/submission.csv" download>Download ranked output</a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">Production AI Candidate Discovery System</p>
+        <h1>Rank candidates the way a great recruiter would.</h1>
+        <p class="lead">TalentSignal_RankAI evaluates career history, skills, behavioral signals, platform activity, logistics fit, and risk patterns to produce a trusted recruiter shortlist - not a keyword-filtered list.</p>
+        <div class="hero-actions">
+          <a class="btn primary" href="#shortlist">View ranked shortlist</a>
+          <a class="btn" href="#method">See scoring logic</a>
+        </div>
+      </div>
+      <aside class="score-card">
+        <span class="live-dot"></span>
+        <h2 id="apiStatus">Production shortlist loading...</h2>
+        <p id="apiNote">The validated production shortlist loads directly from the deployed frontend. The FastAPI ranking API syncs quietly in the background for live endpoint verification.</p>
+        <div class="config-row">
+          <input id="apiBaseInput" placeholder="Backend API URL" />
+          <button id="saveApiBase">Connect</button>
+        </div>
+      </aside>
+    </section>
+
+    <section class="metrics" id="metrics">
+      <article><span id="mCandidates">100</span><small>ranked candidates</small></article>
+      <article><span id="mMax">-</span><small>top score</small></article>
+      <article><span id="mAvg">-</span><small>average score</small></article>
+      <article><span>5</span><small>signal groups</small></article>
+    </section>
+
+    <section class="panel" id="shortlist">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">Trusted Shortlist</p>
+          <h2>Recommended candidates</h2>
+        </div>
+        <div class="toolbar">
+          <input id="search" placeholder="Search candidate, title, reasoning..." />
+          <select id="limit">
+            <option value="10">Top 10</option>
+            <option value="25" selected>Top 25</option>
+            <option value="50">Top 50</option>
+            <option value="100">Top 100</option>
+          </select>
+        </div>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Rank</th><th>Candidate</th><th>Score</th><th>Profile fit</th><th>Reasoning</th></tr></thead>
+          <tbody id="shortlistBody"><tr><td colspan="5">Loading validated production ranked output...</td></tr></tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="grid2" id="method">
+      <article class="panel">
+        <p class="eyebrow">Hybrid architecture</p>
+        <h2>Signals that matter</h2>
+        <ul class="signal-list">
+          <li><b>Technical depth</b><span>retrieval, semantic search, vector databases, ranking, NLP, LLM, MLOps.</span></li>
+          <li><b>Career fit</b><span>AI/search titles, product-company exposure, experience band fit, role progression.</span></li>
+          <li><b>Evidence quality</b><span>real deployed systems, evaluation maturity, production usage, platform building.</span></li>
+          <li><b>Behavioral availability</b><span>last active date, recruiter response, interview completion, open-to-work signal.</span></li>
+          <li><b>Risk controls</b><span>keyword stuffing, inflated skills, low evidence, services-only mismatch, weak availability.</span></li>
+        </ul>
+      </article>
+      <article class="panel">
+        <p class="eyebrow">Component averages</p>
+        <h2>Score composition</h2>
+        <div id="bars" class="bars"></div>
+      </article>
+    </section>
+
+    <section class="panel" id="api">
+      <p class="eyebrow">Live system</p>
+      <h2>Backend and submission assets</h2>
+      <div class="cards">
+        <a class="mini-card" id="docsLink" target="_blank" rel="noopener"><b>FastAPI Docs</b><span>Inspect and test ranking endpoints.</span></a>
+        <a class="mini-card" id="csvLink" href="data/submission.csv" download><b>submission.csv</b><span>Challenge-ready ranked output.</span></a>
+        <a class="mini-card" href="METHODOLOGY.md" target="_blank"><b>Methodology</b><span>Read the full scoring design.</span></a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    © 2026 Ayush Anand · TalentSignal_RankAI™ · All rights reserved.
+  </footer>
+
+  <script src="assets/app.js?v=20260630-fix2"></script>
+</body>
+</html>
