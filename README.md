@@ -2,7 +2,6 @@
 
 **TalentSignal_RankAI** is a complete AI candidate ranking system built for the India Runs / Redrob Data & AI Challenge. It ranks candidates by understanding role fit beyond keyword matching, using a hybrid scoring engine over career history, skills, behavioral signals, platform activity, availability, and risk controls.
 
-This repository is intentionally kept as a single project folder, exactly in normal GitHub repository format. The live project code and required submission artifacts are included without wrapping them inside extra `01_Project_Repository` or `02_Submission_Deliverables` folders.
 
 ## What is included
 
@@ -29,9 +28,7 @@ python validate_submission.py submission.csv
 
 - Backend: Render Web Service using Docker.
 - Frontend: Render Static Site.
-- Database: not required.
-- Google OAuth: not required.
-- Streamlit: not used in the final project.
+
 
 ## Render backend
 
@@ -57,13 +54,5 @@ Environment Variables: none
 ```
 
 The frontend loads the verified production shortlist from `frontend/data/production_shortlist.json` immediately, then syncs with the FastAPI backend quietly when available.
-
-## Submission items
-
-Submit these separately in the challenge portal when required:
-
-1. GitHub repository link.
-2. `docs/TalentSignal_RankAI_Approach_Deck.pdf`.
-3. `submission.csv`.
 
 © 2026 Ayush Anand · TalentSignal_RankAI™ · All rights reserved.
